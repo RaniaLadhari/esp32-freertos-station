@@ -1,0 +1,7 @@
+DHT sensor library for ESPx
+Adafruit GFX Library
+Adafruit SSD1306
+Adafruit MPU6050
+Adafruit Unified Sensor
+Adafruit BusIO
+PubSubClient
