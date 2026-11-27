@@ -4,6 +4,16 @@ Système embarqué temps réel qui surveille la température, l'humidité et les
 
 > Projet simulé sur **Wokwi** : [lien du projet Wokwi](https://wokwi.com/projects/481844165686285313)
 
+### Démonstration
+
+**Chute déclenchée à distance → passage en ALARME**
+
+![Chute et alarme via MQTT](simulation.png)
+
+**Changement du seuil à distance (MQTTBox → ESP32)**
+
+![Commande seuil via MQTT](mqtt.png)
+
 ---
 
 ## Fonctionnalités
