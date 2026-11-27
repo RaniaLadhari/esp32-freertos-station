@@ -8,11 +8,11 @@ Système embarqué temps réel qui surveille la température, l'humidité et les
 
 **Chute déclenchée à distance → passage en ALARME**
 
-![Chute et alarme via MQTT](mqtt-seuil.png)
+![Chute et alarme via MQTT](mqtt-seuil.png.png)
 
 **Changement du seuil à distance (MQTTBox → ESP32)**
 
-![Commande seuil via MQTT](mqtt-chute.png)
+![Commande seuil via MQTT](mqtt-chute.png.png)
 
 ---
 
